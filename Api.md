@@ -64,6 +64,7 @@ The jQuery-Mustache plugin can be configured before use with the following optio
 |`warnOnMissingTemplates`|false| If set to `true`, jQuery-Mustache will throw an Error (via jQuery's `$.error` callback) if a supplied templateId has not been added.  This feature can aid with debugging.
 |`allowOverwrite`|true|If set to `true`, jQuery-Mustache will throw an Error (via jQuery's `$.error` callback)  if you try to add a templateId which has already been added.  When set to false, the new value will overwrite the previous one.|
 |`domTemplateType`|text/html|Used to determine which `<script>` tags contain mustache templates when loaded from the DOM or an external template file based on their `type` attribute, eg: `<script type="text/html">`|
+|`externalTemplateDataType`|text| Specifies the `dataType` attribute used by `jQuery.ajax()` when external templates are loaded.  This can be useful when working on some platforms.
 
 To configure an option just modify it's value:
 	
